@@ -1,0 +1,635 @@
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zainab Ijaz — Portfolio BTS SIO</title>
+  
+  <!-- Polices Google : Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Fichier CSS Externe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. NAVIGATION / EN-TÊTE
+       ========================================== -->
+  <header class="en-tete">
+    <div class="conteneur-en-tete">
+      <a href="accueil.html" class="logo">
+          <p class="texte">Z.IJ</p>
+        <span>Développement Web • BTS SIO</span>
+      </a>
+      
+      <button class="bouton-menu-mobile" id="boutonMenuMobile" aria-label="Ouvrir le menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="navigation-ordinateur">
+        <li><a href="#accueil" class="actif">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <ul class="navigation-mobile" id="navigationMobile">
+        <li><a href="#accueil" class="lien-mobile">Accueil</a></li>
+        <li><a href="#about" class="lien-mobile">À propos</a></li>
+        <li><a href="#skills" class="lien-mobile">Compétences</a></li>
+        <li><a href="#projets" class="lien-mobile">Projets</a></li>
+        <li><a href="#veille" class="lien-mobile">Veille</a></li>
+        <li><a href="#cv" class="lien-mobile">CV</a></li>
+        <li><a href="#contact" class="lien-mobile">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       2. SECTION ACCUEIL
+       ========================================== -->
+  <section id="accueil" class="conteneur-section presentation-principale">
+    <div class="texte-presentation apparition">
+      <span class="statut-etudiante">Étudiante BTS SIO</span>
+      <h1 class="grand-titre">Zainab Ijaz</h1>
+      <p class="phrase-accroche">
+        Passionnée par le développement web et l'exploration de nouvelles technologies.
+      </p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="#projets" class="bouton-chic">Découvrir mes projets</a>
+        <a href="#contact" class="bouton-chic bouton-contour">Me contacter</a>
+      </div>
+    </div>
+    <div class="conteneur-image-principale apparition">
+      <img src="photo.png" alt="Espace de travail développeur web" class="image-principale">
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. SECTION À PROPOS
+       ========================================== -->
+  <section id="about" class="conteneur-section">
+    <div class="en-tete-section apparition">
+      <h2 class="titre-section">À Propos</h2>
+      <p class="sous-titre-section">Mon parcours et mes ambitions technologiques</p>
+    </div>
+
+    <div class="grille-a-propos apparition">
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Programmation informatique" class="image-a-propos">
+      <div class="texte-a-propos">
+        <p>
+          Je m’appelle <strong>Zainab Ijaz</strong>, actuellement étudiante en première année de <strong>BTS SIO (Services Informatiques aux Organisations)</strong>.
+        </p>
+        <p>
+          Curieuse et motivée, je m'intéresse tout particulièrement au <strong>développement web</strong> et à la création d'interfaces numériques claires, fonctionnelles et modernes.
+        </p>
+        <p>
+          Au cours de ma formation, j'apprends à structurer des bases de données, à concevoir des applications web et à appréhender les enjeux de la cybersécurité et de l'architecture réseau.
+        </p>
+      </div>
+    </div>
+	<a href="a-propos.html" class="bouton-a-propos">
+  Qui je suis — Voir en détail &rarr;
+</a>
+  </section>
+  
+  <!-- Section Mon Parcours -->
+<section class="parcours-section">
+  <div class="parcours-container">
+    <h2 class="parcours-title">Mon Parcours</h2>
+    <div class="parcours-title-underline"></div>
+
+    <div class="parcours-grid">
+      
+      <!-- Colonne 1 : Formations -->
+      <div class="parcours-column">
+        <div class="column-header">
+          <div class="column-icon">
+            <!-- Icône Éducation / Diplôme -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <h3>Formation</h3>
+        </div>
+
+        <div class="timeline">
+          <!-- Carte Formation 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="parcours-card">
+              <span class="card-badge">En cours</span>
+              <h4 class="card-title">BTS Services Informatiques aux Organisations (SIO) Option SLAM</h4>
+              <p class="card-date">2025 - 2027</p>
+              <p class="card-location">Lycée Parc des Loges</p>
+              <p class="card-description">Formation spécialisée en solutions d'infrastructures, systèmes, réseaux et développement d'applications.</p>
+              <button class="card-btn">En savoir plus...</button>
+            </div>
+          </div>
+
+          <!-- Carte Formation 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="parcours-card">
+              <span class="card-badge mention">Mention Très Bien</span>
+              <h4 class="card-title">Baccalauréat Professionnel Gestion-Administration</h4>
+              <p class="card-date">2025</p>
+              <p class="card-location">Lycée Robert Doisneau</p>
+              <p class="card-description">Option Européenne – Anglais courant. Solides compétences en gestion administrative, organisationnelle et relationnelle.</p>
+              <button class="card-btn">En savoir plus...</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne 2 : Expériences -->
+      <div class="parcours-column">
+        <div class="column-header">
+          <div class="column-icon">
+            <!-- Icône Mallette / Expérience -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <h3>Expérience</h3>
+        </div>
+
+        <div class="timeline">
+          <!-- Carte Expérience 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="parcours-card">
+              <span class="card-badge stage">Stage</span>
+              <h4 class="card-title">Développeuse Web & Soutien Point de Vente</h4>
+              <p class="card-date">2025 - 2026</p>
+              <p class="card-location">Boutique ARBELLA (Parfumerie)</p>
+              <p class="card-description">Création et déploiement complet du site web de la boutique pour moderniser l'image de marque et dynamiser l'activité.</p>
+              <button class="card-btn">En savoir plus...</button>
+            </div>
+          </div>
+
+          <!-- Carte Expérience 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="parcours-card">
+              <span class="card-badge stage">Stage</span>
+              <h4 class="card-title">Agent Polyvalente & Assistante Clientèle</h4>
+              <p class="card-date">2024 - 2025</p>
+              <p class="card-location">IKANJI – Maison de bien-être</p>
+              <p class="card-description">Gestion globale de la relation clientèle : accueil physique, téléphonique et optimisation continue de l'expérience client.</p>
+              <button class="card-btn">En savoir plus...</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ==========================================
+       4. SECTION COMPÉTENCES
+       ========================================== -->
+	   <section id="skills" class="skills-certifs-section">
+ <!-- Section Compétences & Certifications (Pur HTML / CSS) -->
+<section class="skills-certifs-section">
+  <div class="skills-certifs-container">
+    
+    <h2 class="section-title">Compétences & Certifications</h2>
+    <p class="section-subtitle">Les compétences étudiées et les certifications obtenues</p>
+    <div class="title-underline"></div>
+
+    <!-- 1. Bloc des Compétences (5 compétences) -->
+    <div class="skills-grid">
+      
+      <!-- HTML5 -->
+      <div class="card card-skill">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 3l1.8 15.6L12 21l6.2-2.4L20 3H4z"/>
+            <path d="M17 7H7l.4 4H16.5l-.6 6L12 18.2l-3.9-1.2-.2-3" stroke="var(--accent-gold)" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="card-name">HTML5 / CSS3</h3>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="card card-skill">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <path d="M10 15v-3a1 1 0 0 0-1-1H8" stroke="var(--accent-gold)"/>
+            <path d="M13 15a1.5 1.5 0 0 0 3 0v-2a1.5 1.5 0 0 0-3 0" stroke="var(--accent-gold)"/>
+          </svg>
+        </div>
+        <h3 class="card-name">JavaScript</h3>
+      </div>
+
+      <!-- PHP -->
+      <div class="card card-skill">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="12" rx="10" ry="6"/>
+            <path d="M7 10v4M7 12h2a1 1 0 0 0 0-2H7" stroke="var(--accent-gold)"/>
+            <path d="M12 10v4M12 12h2a1 1 0 0 0 0-2h-2" stroke="var(--accent-gold)"/>
+            <path d="M17 10v4" stroke="var(--accent-gold)"/>
+          </svg>
+        </div>
+        <h3 class="card-name">PHP</h3>
+      </div>
+
+      <!-- Python -->
+      <div class="card card-skill">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8 2 8 3.5 8 5v2h8V5c0-1.5 0-3-4-3z" stroke="var(--accent-gold)"/>
+            <path d="M16 7v6c0 1.5 0 3-4 3H8"/>
+            <path d="M12 22c4 0 4-1.5 4-3v-2H8v2c0 1.5 0 3 4 3z"/>
+          </svg>
+        </div>
+        <h3 class="card-name">Python</h3>
+      </div>
+
+      <!-- GLPI -->
+      <div class="card card-skill">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M8 21h8M12 17v4" stroke="var(--accent-gold)"/>
+            <path d="M7 8h10M7 12h7" stroke="var(--accent-gold)"/>
+          </svg>
+        </div>
+        <h3 class="card-name">GLPI</h3>
+      </div>
+
+    </div>
+
+    <!-- 2. Sous-titre Intermédiaire : Certifications -->
+    <div class="certifs-header">
+      <h3 class="sub-section-title">Certifications</h3>
+      <div class="sub-title-underline"></div>
+    </div>
+
+    <!-- 3. Bloc des Certifications -->
+    <div class="certifs-grid">
+      
+      <!-- Atelier RGPD -->
+      <div class="card card-certif">
+        <div class="certif-badge">Certification</div>
+        <div class="card-icon certif-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="var(--accent-gold)"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <h3 class="card-name">L'Atelier RGPD</h3>
+        <p class="certif-subtitle">CNIL – Protection des données</p>
+      </div>
+
+      <!-- SecNumAcadémie -->
+      <div class="card card-certif">
+        <div class="certif-badge">Certification</div>
+        <div class="card-icon certif-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="var(--accent-gold)"/>
+          </svg>
+        </div>
+        <h3 class="card-name">SecNumAcadémie</h3>
+        <p class="certif-subtitle">ANSSI – Cybersécurité</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  
+
+  <!-- ==========================================
+       5. SECTION PROJETS
+       ========================================== -->
+<!-- Section Projets -->
+	
+	<section class="projets-section" id="projets">
+	  <div class="projets-container">
+		
+		<h2 class="section-title">Mes Réalisations</h2>
+		<div class="title-underline"></div>
+
+		<div class="projets-grid">
+
+		  <!-- Projet 1 : Portfolio -->
+		  <article class="projet-card">
+			<span class="projet-status">Projet Personnel</span>
+			<div class="projet-img-wrapper">
+			  <img src="portefolio.png" alt="Aperçu Portfolio">
+			</div>
+			<h3 class="projet-title">Portfolio Professionnel</h3>
+			<p class="projet-desc">Site vitrine personnel responsive pour présenter mon parcours et mes compétences.</p>
+			<button class="btn-detail btn-modal-trigger" data-modal="modal-portfolio">Détails du projet</button>
+		  </article>
+
+		  <!-- Projet 2 : Arbella -->
+		  <article class="projet-card">
+			<span class="projet-status">PFMP</span>
+			<div class="projet-img-wrapper">
+			  <img src="arbella.site.png" alt="Aperçu Site Arbella">
+			</div>
+			<h3 class="projet-title">Boutique & Vitrine Arbella</h3>
+			<p class="projet-desc">Création d'un site vitrine et catalogue de produits pour la marque Arbella.</p>
+			<button class="btn-detail btn-modal-trigger" data-modal="modal-arbella">Détails du projet</button>
+		  </article>
+
+		  <!-- Projet 3 : Gestion DVD -->
+		  <article class="projet-card">
+			<span class="projet-status">Projet Académique</span>
+			<div class="projet-img-wrapper">
+			  <img src="dvd store.png" alt="Aperçu Catalogue DVD">
+			</div>
+			<h3 class="projet-title">Catalogue de DVD</h3>
+			<p class="projet-desc">Site e-commerce dédié aux DVD, conçu pour les passionnés de cinéma souhaitant découvrir, acheter et collectionner leurs films préférés.</p>
+			<button class="btn-detail btn-modal-trigger" data-modal="modal-dvd">Détails du projet</button>
+		  </article>
+
+		  <!-- Projet 4 : Merise & BDD -->
+		  <article class="projet-card">
+			<span class="projet-status">Conception</span>
+			<div class="projet-img-wrapper">
+			  <img src="mcd.png" alt="Aperçu Modélisation BDD">
+			</div>
+			<h3 class="projet-title">Conception & BDD (MERISE)</h3>
+			<p class="projet-desc">Modélisation de bases de données, création de MCD/MLD et requêtes SQL.</p>
+			<button class="btn-detail btn-modal-trigger" data-modal="modal-merise">Détails du projet</button>
+		  </article>
+
+		</div>
+	  </div>
+	</section>
+
+	<!-- ========================================== -->
+	<!-- POP-UPS / FENÊTRES MODALES MINIMALISTES     -->
+	<!-- ========================================== -->
+
+	<!-- Pop-up Portfolio -->
+	<div class="modal" id="modal-portfolio">
+	  <div class="modal-overlay"></div>
+	  <div class="modal-content">
+		<button class="modal-close">&times;</button>
+		<span class="projet-status">Projet Personnel</span>
+		<h3>Portfolio Professionnel</h3>
+		<p class="modal-text">
+		  <strong>Contexte & Réalisation :</strong><br>
+		  Ce site web a été conçu de A à Z pour servir de vitrine professionnelle. Il regroupe l'ensemble de mes compétences, certifications et projets réalisés au cours de mon parcours en BTS SIO. L'objectif était de créer une interface sobre, fluide et responsive.
+		</p>
+	  </div>
+	</div>
+
+	<!-- Pop-up Arbella -->
+	<div class="modal" id="modal-arbella">
+	  <div class="modal-overlay"></div>
+	  <div class="modal-content">
+		<button class="modal-close">&times;</button>
+		<span class="projet-status">Stage</span>
+		<h3>Boutique & Vitrine Arbella</h3>
+		<p class="modal-text">
+		  <strong>Contexte & Réalisation :</strong><br>
+		 
+
+		Lors de mon stage de six semaines, j’ai participé à la conception et au développement d’un site e-commerce pour la boutique ARBELLA. J’ai principalement contribué au développement front-end, à la mise en place de fonctionnalités dynamiques et à l’organisation du code. Cette expérience m’a permis de mettre en pratique mes compétences en HTML, CSS, JavaScript et PHP, tout en apportant ma contribution à la réalisation d’un site fonctionnel et adapté au cahier des charges.
+
+		</p>
+	  </div>
+	</div>
+
+	<!-- Pop-up DVD -->
+	<div class="modal" id="modal-dvd">
+	  <div class="modal-overlay"></div>
+	  <div class="modal-content">
+		<button class="modal-close">&times;</button>
+		<span class="projet-status">Projet Académique</span>
+		<h3>DVD STORE</h3>
+		<p class="modal-text">
+		  <strong>Contexte & Réalisation :</strong><br>
+		  Projet développé dans le cadre de mes études. Ce site web est fonctionnelle, permet de parcourir un catalogue de films, de filtrer par genre et de gérer les données en arrière-plan grâce à une base de données MySQL interconnectée.
+		</p>
+	  </div>
+	</div>
+
+	<!-- Pop-up Merise -->
+	<div class="modal" id="modal-merise">
+	  <div class="modal-overlay"></div>
+	  <div class="modal-content">
+		<button class="modal-close">&times;</button>
+		<span class="projet-status">Conception</span>
+		<h3>Conception & BDD (MERISE)</h3>
+		<p class="modal-text">
+		  <strong>Contexte & Réalisation :</strong><br>
+		  Travail de modélisation orienté sur la méthode MERISE. Ce projet regroupe la phase d'analyse des besoins métiers, la réalisation de schémas conceptuels (MCD) et logiques (MLD), ainsi que la rédaction de scripts SQL pour la création et le contrôle des bases de données.
+		</p>
+	  </div>
+	</div>
+<!-- ==========================================
+       6. SECTION VEILLE TECHNOLOGIQUE
+       ========================================== -->
+  <section id="veille" class="conteneur-section">
+    <div class="en-tete-section apparition">
+      <h2 class="titre-section">Veille Technologique</h2>
+      <p class="sous-titre-section">Informer ma pratique par le suivi des évolutions numériques</p>
+    </div>
+
+    <div class="boite-veille apparition">
+      <h3>Accéder à mes thématiques de Veille</h3>
+      <p>
+        Dans le cadre du BTS SIO, je réalise une veille technologique sur l'écosystème des assistants vocaux (Siri, Alexa), en analysant leur fonctionnement, l'impact sur la vie privée et les enjeux de cybersécurité (réseaux IoT, cloud et protection des données).
+      </p>
+      <a href="veille.html" class="bouton-chic" style="background-color: var(--couleur-fauve); border-color: var(--couleur-fauve);">
+        Consulter la page Veille Technologique <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+  <!-- ==========================================
+       7. SECTION CV
+       ========================================== -->
+  <section id="cv" class="conteneur-section">
+    <div class="en-tete-section apparition">
+      <h2 class="titre-section">Curriculum Vitae</h2>
+      <p class="sous-titre-section">Aperçu de mon parcours académique</p>
+    </div>
+
+    <div class="boite-cv apparition">
+      <h3 style="font-family: var(--police-titre); font-size: 1.5rem; margin-bottom: 0.8rem;">Mon CV au format PDF</h3>
+      <p style="color: var(--couleur-texte-attenue); margin-bottom: 1.5rem; font-size: 0.95rem;">
+        Vous pouvez télécharger ou directement consulter mon CV mis à jour pour en savoir plus sur mes modules d'études.
+      </p>
+      <a href="CV-info.PDF" target="_blank" class="bouton-chic">
+        <i class="fa-solid fa-file-arrow-down"></i> Télécharger mon CV (PDF)
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. SECTION CONTACT
+       ========================================== -->
+  <section class="section-contact" id="contact">
+  <h3>Me contacter</h3>
+  
+  <!-- L'attribut action pointe vers FormSubmit avec ton adresse mail -->
+  <form action="https://formsubmit.co/ijazzainab76@gmail.com" method="POST" class="formulaire">
+    
+    <!-- Redirection après envoi : mets le lien de ton site GitHub Pages -->
+    <input type="hidden" name="_next" value="https://github.com/ijazzainab76-lang/Z.IJ-Dev-Portfolio.git/index.html">
+    
+    <!-- Objet du mail reçu par défaut -->
+    <input type="hidden" name="_subject" value="Nouveau message de mon Portfolio !">
+
+    <!-- Désactiver le captcha (optionnel, supprime la ligne si tu veux un captcha) -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="ligne-formulaire">
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" required>
+    </div>
+
+    <div class="ligne-formulaire">
+      <label for="email">E-mail :</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="ligne-formulaire">
+      <label for="sujet">Sujet :</label>
+      <input type="text" id="sujet" name="sujet" required>
+    </div>
+
+    <div class="ligne-formulaire">
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+
+    <div class="ligne-formulaire">
+      <input type="submit" value="Envoyer">
+    </div>
+
+  </form>
+</section>
+
+  <!-- BOUTON RETOUR EN HAUT -->
+  <div class="bouton-retour-haut" id="boutonRetourHaut" aria-label="Retourner en haut">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- ==========================================
+       9. PIED DE PAGE (FOOTER)
+       ========================================== -->
+  <footer class="pied-de-page">
+    <div class="conteneur-pied-de-page">
+      <p class="droits-auteur">&copy; 2026 Zainab Ijaz. Portfolio BTS SIO.</p>
+      
+      <ul class="reseaux-sociaux">
+        <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       10. JAVASCRIPT FRANÇAIS
+       ========================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // 1. Menu Mobile Hamburger
+      const boutonMenuMobile = document.getElementById('boutonMenuMobile');
+      const navigationMobile = document.getElementById('navigationMobile');
+      const liensMobiles = document.querySelectorAll('.lien-mobile');
+
+      boutonMenuMobile.addEventListener('click', () => {
+        navigationMobile.classList.toggle('actif');
+        const icone = boutonMenuMobile.querySelector('i');
+        icone.classList.toggle('fa-bars');
+        icone.classList.toggle('fa-xmark');
+      });
+
+      liensMobiles.forEach(lien => {
+        lien.addEventListener('click', () => {
+          navigationMobile.classList.remove('actif');
+          const icone = boutonMenuMobile.querySelector('i');
+          icone.classList.add('fa-bars');
+          icone.classList.remove('fa-xmark');
+        });
+      });
+	
+	
+      // 2. Animation au Défilement
+      const elementsApparition = document.querySelectorAll('.apparition');
+      const verifierApparition = () => {
+        const hauteurFenetre = window.innerHeight;
+        elementsApparition.forEach(element => {
+          const positionHaute = element.getBoundingClientRect().top;
+          if (positionHaute < hauteurFenetre - 80) {
+            element.classList.add('actif');
+          }
+        });
+      };
+      window.addEventListener('scroll', verifierApparition);
+      verifierApparition();
+
+      // 3. Bouton Retour en Haut
+      const boutonRetourHaut = document.getElementById('boutonRetourHaut');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+          boutonRetourHaut.classList.add('visible');
+        } else {
+          boutonRetourHaut.classList.remove('visible');
+        }
+      });
+
+      boutonRetourHaut.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    });
+	//section veille 
+	// --- Gestion de la Pop-up Projets ---
+const triggers = document.querySelectorAll('.btn-modal-trigger');
+const modals = document.querySelectorAll('.modal');
+
+triggers.forEach(button => {
+  button.addEventListener('click', () => {
+    const modalId = button.getAttribute('data-modal');
+    const modal = document.getElementById(modalId);
+    if (modal) {
+      modal.classList.add('active');
+    }
+  });
+});
+
+modals.forEach(modal => {
+  const closeBtn = modal.querySelector('.modal-close');
+  const overlay = modal.querySelector('.modal-overlay');
+
+  const closeModal = () => modal.classList.remove('active');
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (overlay) overlay.addEventListener('click', closeModal);
+});
+
+// Fermer avec la touche Échap
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    modals.forEach(modal => modal.classList.remove('active'));
+  }
+});
+  </script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Mon Parcours & Passions</title>
+  
+  <style>
+    /* --- VARIABLES ET THÈME CHALEUREUX --- */
+    :root {
+      --fond-page: #faf6f0;           /* Crème doux */
+      --fond-carte: #ffffff;
+      --texte-principal: #4a1525;    /* Bordeaux d'origine */
+      --texte-secondaire: #7a5460;   /* Bordeaux adouci */
+      --accent-terracotta: #d97706;  /* Ambre / Terracotta */
+      --accent-rose: #fbe7e8;        /* Fond rose doux */
+      --bordure-douce: #ebdcd0;
+    }
+
+    body {
+      background-color: var(--fond-page);
+      color: var(--texte-principal);
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* En-tête */
+    .entete-principale {
+      padding: 20px 40px;
+      background-color: transparent;
+    }
+
+    .navigation-conteneur {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-site {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--texte-principal);
+      text-decoration: none;
+    }
+
+    .lien-retour {
+      color: var(--texte-secondaire);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .lien-retour:hover {
+      color: var(--texte-principal);
+    }
+
+    /* Conteneur Général */
+    .conteneur-a-propos {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 20px 60px 20px;
+    }
+
+    /* Section En-tête / Présentation */
+    .section-introduction {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .badge-personnel {
+      background-color: var(--accent-rose);
+      color: var(--texte-principal);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .section-introduction h1 {
+      font-size: 2.2rem;
+      margin: 0 0 10px 0;
+      color: var(--texte-principal);
+    }
+
+    .sous-titre {
+      color: var(--texte-secondaire);
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    /* Section Passions */
+    .section-passions {
+      margin-bottom: 60px;
+    }
+
+    .titre-section {
+      font-size: 1.4rem;
+      color: var(--texte-principal);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .grille-passions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .carte-passion {
+      background: var(--fond-carte);
+      border: 1px solid var(--bordure-douce);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .carte-passion:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(74, 21, 37, 0.08);
+    }
+
+    .image-passion img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contenu-passion {
+      padding: 20px;
+    }
+
+    .contenu-passion h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.1rem;
+      color: var(--texte-principal);
+    }
+
+    .contenu-passion p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--texte-secondaire);
+      line-height: 1.55;
+    }
+
+    /* Section Projet Pro */
+    .carte-projet-pro {
+      background-color: #ffffff;
+      border: 1px solid var(--bordure-douce);
+      border-radius: 16px;
+      padding: 35px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .badge-carriere {
+      color: var(--accent-terracotta);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .texte-projet-pro h2 {
+      font-size: 1.5rem;
+      margin: 8px 0 16px 0;
+      color: var(--texte-principal);
+    }
+
+    .texte-projet-pro p {
+      color: var(--texte-secondaire);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+
+    /* Étapes du Parcours */
+    .liste-etapes {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .element-etape {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background-color: var(--fond-page);
+      padding: 12px 18px;
+      border-radius: 12px;
+    }
+
+    .numero-etape {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--accent-terracotta);
+    }
+
+    .element-etape strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--texte-principal);
+    }
+
+    .element-etape p {
+      margin: 0;
+      font-size: 0.78rem;
+      color: var(--texte-secondaire);
+    }
+
+    /* Pied de page */
+    .pied-de-page-a-propos {
+      text-align: center;
+      padding: 30px 0;
+      font-size: 0.8rem;
+      color: var(--texte-secondaire);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .carte-projet-pro {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- En-tête / Navigation -->
+  <header class="entete-principale">
+    <nav class="navigation-conteneur">
+      <a href="index.html" class="logo-site">Z.IJ</a>
+      <a href="index.html" class="lien-retour">&larr; Retour à l'accueil</a>
+    </nav>
+  </header>
+
+  <main class="conteneur-a-propos">
+    
+    <!-- Section Introduction -->
+    <section class="section-introduction">
+      <span class="badge-personnel">Présentation</span>
+      <h1>Découvrir qui je suis</h1>
+      <p class="sous-titre">
+        Au-delà du code et de l'informatique, voici ce qui me passionne au quotidien et la trajectoire professionnelle que je me trace.
+      </p>
+    </section>
+
+    <!-- Section Passions & Hobbies -->
+    <section class="section-passions">
+      <h2 class="titre-section">Mes Passions & Engagements</h2>
+      
+      <div class="grille-passions">
+        
+        <!-- Carte 1 : Photographie -->
+        <article class="carte-passion">
+          <div class="image-passion">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80" alt="Appareil photo">
+          </div>
+          <div class="contenu-passion">
+            <h3>Photographie</h3>
+            <p>
+              Capturer des moments, jouer avec la lumière et observer le monde sous un autre angle. La photo me permet de développer mon sens du détail et mon œil créatif.
+            </p>
+          </div>
+        </article>
+
+        <!-- Carte 2 : Sport -->
+        <article class="carte-passion">
+          <div class="image-passion">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="Activité sportive">
+          </div>
+          <div class="contenu-passion">
+            <h3>Sport & Dépassement</h3>
+            <p>
+              Pratiquer une activité physique est essentiel pour garder l'équilibre. Le sport m'enseigne la discipline, la persévérance et le dépassement de soi.
+            </p>
+          </div>
+        </article>
+
+        <!-- Carte 3 : Bénévolat -->
+        <article class="carte-passion">
+          <div class="image-passion">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=600&q=80" alt="Entraide et bénévolat">
+          </div>
+          <div class="contenu-passion">
+            <h3>Bénévolat Actif</h3>
+            <p>
+              S'engager pour les autres et donner de son temps. Être bénévole me permet de renforcer mon esprit d'équipe, mon empathie et mon sens du collectif.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section Projet Professionnel -->
+    <section class="section-projet-pro">
+      <div class="carte-projet-pro">
+        <div class="texte-projet-pro">
+          <span class="badge-carriere">Ambition</span>
+          <h2>Mon Projet Professionnel</h2>
+          <p>
+            Actuellement en préparation de mon <strong>BTS SIO</strong>, mon objectif principal est d'acquérir des bases solides en développement et d'affiner mes compétences techniques.
+          </p>
+          <p>
+            Passionnée par la création numérique, je souhaite poursuivre mes études vers une <strong>Licence informatique</strong> pour me spécialiser, puis viser un <strong>Master</strong> afin d'atteindre pleinement mon objectif : devenir <strong>Développeuse</strong> à part entière.
+          </p>
+        </div>
+        <div class="liste-etapes">
+          <div class="element-etape">
+            <span class="numero-etape">01</span>
+            <div>
+              <strong>BTS SIO</strong>
+              <p>Acquisition des fondamentaux web & réseau</p>
+            </div>
+          </div>
+          <div class="element-etape">
+            <span class="numero-etape">02</span>
+            <div>
+              <strong>Licence Informatique</strong>
+              <p>Approfondissement du développement</p>
+            </div>
+          </div>
+          <div class="element-etape">
+            <span class="numero-etape">03</span>
+            <div>
+              <strong>Master & Métier</strong>
+              <p>Spécialisation et diplôme de Développeuse</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied-de-page-a-propos">
+    <p>&copy; 2026 — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
