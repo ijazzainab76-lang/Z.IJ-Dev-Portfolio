@@ -1,0 +1,329 @@
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet PFMP — Boutique & Vitrine Arbella</title>
+
+  <!-- Polices Google : Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Fichier CSS Global (Navigation, Pied de page & Variables) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Styles spécifiques à la page Projet -->
+  <style>
+    .page-projet-conteneur {
+      margin-top: 165px;
+      max-width: 1000px;
+    }
+
+    .projet-carte-principale {
+      background-color: #ffffff;
+      border: 1px solid var(--couleur-sable);
+      border-radius: 12px;
+      padding: 3rem;
+      box-shadow: var(--ombre-douce);
+    }
+
+    .projet-entete {
+      border-bottom: 2px solid var(--couleur-creme);
+      padding-bottom: 1.8rem;
+      margin-bottom: 2rem;
+    }
+
+    .projet-titre-principal {
+      font-family: var(--police-titre);
+      font-size: 2.3rem;
+      color: var(--couleur-bordeaux-fonce);
+      margin: 0.4rem 0 0.6rem 0;
+      line-height: 1.2;
+    }
+
+    .projet-sous-titre {
+      font-size: 1.05rem;
+      color: var(--couleur-texte-attenue);
+    }
+
+    /* Bandeau d'informations clés (Date, Durée, Contexte, Technologies) */
+    .projet-infos-cles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .info-cle-boite {
+      background-color: var(--couleur-fond-corps);
+      border: 1px solid var(--couleur-sable);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+    }
+
+    .info-cle-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--couleur-fauve);
+      margin-bottom: 0.3rem;
+    }
+
+    .info-cle-valeur {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--couleur-bordeaux-fonce);
+    }
+
+    /* Blocs de description */
+    .projet-bloc {
+      margin-bottom: 2.4rem;
+    }
+
+    .projet-bloc:last-child {
+      margin-bottom: 0;
+    }
+
+    .projet-bloc-titre {
+      font-family: var(--police-titre);
+      font-size: 1.35rem;
+      color: var(--couleur-bordeaux-fonce);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--couleur-sable);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .projet-bloc-titre i {
+      color: var(--couleur-fauve);
+      font-size: 1rem;
+    }
+
+    .projet-bloc p {
+      font-size: 0.95rem;
+      color: var(--couleur-texte);
+      margin-bottom: 0.9rem;
+    }
+
+    .projet-liste {
+      padding-left: 1.2rem;
+      font-size: 0.94rem;
+      color: var(--couleur-texte);
+    }
+
+    .projet-liste li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Grille Maquette & Aperçus du site */
+    .galerie-visuels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.2rem;
+    }
+
+    .visuel-carte {
+      background-color: var(--couleur-fond-corps);
+      border: 1px solid var(--couleur-sable);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .visuel-carte img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--couleur-sable);
+    }
+
+    .visuel-legende {
+      padding: 0.9rem 1rem;
+    }
+
+    .visuel-legende strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--couleur-bordeaux-fonce);
+      margin-bottom: 0.2rem;
+    }
+
+    .visuel-legende span {
+      font-size: 0.84rem;
+      color: var(--couleur-texte-attenue);
+    }
+
+    /* Encadré Bilan / Contraintes */
+    .projet-encadre-bilan {
+      background-color: var(--couleur-creme);
+      border-left: 4px solid var(--couleur-fauve);
+      padding: 1.2rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.93rem;
+    }
+
+    @media (max-width: 768px) {
+      .projet-carte-principale {
+        padding: 1.8rem 1.3rem;
+      }
+
+      .projet-titre-principal {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="en-tete">
+    <div class="conteneur-en-tete">
+      <a href="index.html" class="logo">
+        <p class="texte">Z.IJ</p>
+        <span>Réalisation PFMP • BTS SIO SLAM</span>
+      </a>
+
+      <ul class="navigation-ordinateur">
+        <li><a href="index.html#projets">&larr; Retour aux projets</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="veille.html">Veille</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL DU PROJET -->
+  <main class="conteneur-section page-projet-conteneur">
+
+    <article class="projet-carte-principale">
+
+      <!-- En-tête du projet -->
+      <header class="projet-entete">
+        <span class="statut-etudiante">Stage de 1re année • BTS SIO SLAM</span>
+        <h1 class="projet-titre-principal">Boutique Vitrine ARBELLA</h1>
+        <p class="projet-sous-titre">
+          Conception et développement d'un site e-commerce pour accompagner le lancement d'une nouvelle gamme de vêtements et accessoires.
+        </p>
+      </header>
+
+      <!-- Fiche synthétique -->
+      <section class="projet-infos-cles">
+        <div class="info-cle-boite">
+          <span class="info-cle-label"><i class="fa-regular fa-calendar"></i> Date du projet</span>
+          <span class="info-cle-valeur">17 mai au 27 juin 2026</span>
+        </div>
+        <div class="info-cle-boite">
+          <span class="info-cle-label"><i class="fa-regular fa-clock"></i> Temps passé</span>
+          <span class="info-cle-valeur">6 semaines (PFMP)</span>
+        </div>
+        <div class="info-cle-boite">
+          <span class="info-cle-label"><i class="fa-solid fa-store"></i> Entreprise</span>
+          <span class="info-cle-valeur">ARBELLA (Évry-Courcouronnes)</span>
+        </div>
+        <div class="info-cle-boite">
+          <span class="info-cle-label"><i class="fa-solid fa-code"></i> Technologies</span>
+          <span class="info-cle-valeur">Figma, HTML, CSS, JS, PHP</span>
+        </div>
+      </section>
+
+      <!-- 1. Contexte & Besoins -->
+      <section class="projet-bloc">
+        <h2 class="projet-bloc-titre">
+          <i class="fa-solid fa-circle-info"></i> Contexte et Objectifs
+        </h2>
+        <p>
+          Implantée au centre commercial <strong>Le Spot</strong> à Évry-Courcouronnes, la boutique <strong>ARBELLA</strong> (spécialisée dans les parfums) a décidé de diversifier son offre en lançant une nouvelle collection de vêtements et d'accessoires, tout en mettant fin à son contrat avec son ancien prestataire web.
+        </p>
+        <p>
+          Réalisé en binôme avec une autre stagiaire sous la supervision de la dirigeante, ce projet visait à <strong>concevoir de zéro une plateforme e-commerce moderne</strong> adaptée à cette nouvelle identité de marque, après avoir dans un premier temps renforcé la visibilité locale (fiche Google Business, Instagram et TikTok).
+        </p>
+      </section>
+
+      <!-- 2. Réalisation technique -->
+      <section class="projet-bloc">
+        <h2 class="projet-bloc-titre">
+          <i class="fa-solid fa-laptop-code"></i> Étapes de réalisation
+        </h2>
+        <ul class="projet-liste">
+          <li><strong>Conception & Maquettage (Figma) :</strong> Relecture technique du cahier des charges et création des maquettes d'interfaces autour d'une palette sobre (nude, beige, blanc et noir).</li>
+          <li><strong>Architecture Front-End :</strong> Développement page par page sous Visual Studio Code (Accueil, Boutique par catégories, À propos et Fiches produits) en HTML5 et CSS3.</li>
+          <li><strong>Fonctionnalités dynamiques (JavaScript & PHP) :</strong> Affichage détaillé des articles (choix de couleur, quantité), mise en place d'une <em>wishlist</em> (favoris) et d'un panier avec calcul automatique du montant total.</li>
+          <li><strong>Tests & Validation :</strong> Vérification de la cohérence visuelle et correction des bugs sur Google Chrome et Mozilla Firefox.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Maquettes & Visuels du site -->
+      <section class="projet-bloc">
+        <h2 class="projet-bloc-titre">
+          <i class="fa-regular fa-images"></i> Maquette et Aperçus du site
+        </h2>
+        <p>
+          Aperçu de l'interface conçue sur Figma et des différentes pages développées pour le catalogue en ligne :
+        </p>
+
+        <div class="galerie-visuels">
+          <!-- Visuel 1 : Maquette Figma -->
+          <figure class="visuel-carte">
+            <img src="maquette-arbella.png" alt="Maquette Figma du site Arbella">
+            <figcaption class="visuel-legende">
+              <strong>1. Maquette sous Figma</strong>
+              <span>Zonage et choix de la charte graphique (nude, beige, noir).</span>
+            </figcaption>
+          </figure>
+
+          <!-- Visuel 2 : Page d'accueil -->
+          <figure class="visuel-carte">
+            <img src="arbella.site.png" alt="Page d'accueil du site Arbella">
+            <figcaption class="visuel-legende">
+              <strong>2. Page d'accueil (SS'26 Collection)</strong>
+              <span>Bannière principale et accès direct au catalogue.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Visuel 3 : Page Boutique / Catalogue -->
+          <figure class="visuel-carte">
+            <img src="arbella-boutique.png" alt="Catalogue produits de la boutique Arbella">
+            <figcaption class="visuel-legende">
+              <strong>3. Page Boutique et Catégories</strong>
+              <span>Navigation par univers (Casual, Chic, Tenues pudiques, Accessoires).</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 4. Limites & Bilan -->
+      <section class="projet-bloc">
+        <h2 class="projet-bloc-titre">
+          <i class="fa-solid fa-check-double"></i> Limites et Bilan
+        </h2>
+        <div class="projet-encadre-bilan">
+          <p style="margin-bottom: 0;">
+            La partie panier fonctionne pleinement côté client en JavaScript, mais l'intégration finale avec <strong>Shopify</strong> (paiement et gestion des commandes) n'a pas pu être finalisée faute d'accès administrateur disponibles avant la fin des six semaines. Ce stage m'a permis de gagner en autonomie technique, de structurer une arborescence de projet complète et de mettre en pratique les méthodes vues en BTS SIO SLAM.
+          </p>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="pied-de-page">
+    <div class="conteneur-pied-de-page">
+      <p class="droits-auteur">&copy; 2026 Zainab Ijaz. Portfolio BTS SIO.</p>
+      <ul class="reseaux-sociaux">
+        <li><a href="index.html#contact" aria-label="Contact"><i class="fa-solid fa-envelope"></i></a></li>
+        <li><a href="https://github.com/ijazzainab76-lang" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,456 @@
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet BTS — DVD Store</title>
+
+  <!-- Polices Google : Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Fichier CSS Global (Navigation, Pied de page & Variables) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Style Bordeaux Profond & Aéré pour la page DVD Store -->
+  <style>
+    body.page-dvd {
+      background-color: #2b1218; /* Bordeaux profond et chaleureux, moins dur que le noir */
+      color: #f6efe9;
+    }
+
+    /* Bandeau d'introduction plein écran en haut de page */
+    .dvd-hero {
+      padding: 175px 2rem 3.5rem 2rem;
+      background: linear-gradient(180deg, #3b1922 0%, #2b1218 100%);
+      border-bottom: 1px solid rgba(212, 163, 89, 0.2);
+    }
+
+    .dvd-conteneur-large {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .dvd-etiquette {
+      display: inline-block;
+      padding: 0.35rem 1rem;
+      background-color: rgba(212, 163, 89, 0.15);
+      border: 1px solid rgba(212, 163, 89, 0.45);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #e6be7a;
+      margin-bottom: 1rem;
+    }
+
+    .dvd-titre {
+      font-family: var(--police-titre);
+      font-size: 2.8rem;
+      color: #ffffff;
+      margin-bottom: 0.8rem;
+      line-height: 1.2;
+    }
+
+    .dvd-description-courte {
+      font-size: 1.1rem;
+      color: #dfd0c8;
+      max-width: 780px;
+      margin-bottom: 2.2rem;
+    }
+
+    /* Ligne d'infos clés étalée sur la largeur */
+    .dvd-infos-ligne {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dvd-info-item span {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #d4a359;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .dvd-info-item strong {
+      font-size: 1rem;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Sections aérées sans cadre central */
+    .dvd-section {
+      padding: 4rem 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .dvd-section:last-of-type {
+      border-bottom: none;
+    }
+
+    .dvd-section-titre {
+      font-family: var(--police-titre);
+      font-size: 1.8rem;
+      color: #ffffff;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .dvd-section-titre i {
+      color: #d4a359;
+      font-size: 1.3rem;
+    }
+
+    .dvd-texte {
+      font-size: 1rem;
+      color: #e6dad3;
+      max-width: 850px;
+      margin-bottom: 1.2rem;
+      line-height: 1.75;
+    }
+
+    .dvd-texte strong {
+      color: #ffffff;
+    }
+
+    /* Grille des étapes d'apprentissage */
+    .dvd-grille-etapes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .dvd-etape {
+      background-color: #381820;
+      border: 1px solid rgba(212, 163, 89, 0.22);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .dvd-etape-numero {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #d4a359;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .dvd-etape h3 {
+      font-size: 1.08rem;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .dvd-etape p {
+      font-size: 0.9rem;
+      color: #d9c8c0;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Grille des fonctionnalités */
+    .dvd-grille-fonctions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .dvd-fonction {
+      background-color: rgba(255, 255, 255, 0.04);
+      border-left: 3px solid #d4a359;
+      padding: 1.2rem 1.4rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .dvd-fonction h3 {
+      font-size: 1.02rem;
+      color: #ffffff;
+      margin-bottom: 0.4rem;
+    }
+
+    .dvd-fonction p {
+      font-size: 0.9rem;
+      color: #d9c8c0;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Galerie des 3 captures d'écran en grand format */
+    .dvd-galerie {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .dvd-image-carte {
+      background-color: #381820;
+      border: 1px solid rgba(212, 163, 89, 0.25);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.25s ease;
+    }
+
+    .dvd-image-carte:hover {
+      transform: translateY(-4px);
+    }
+
+    .dvd-image-carte img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background-color: #220e13;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dvd-image-legende {
+      padding: 1.1rem 1.3rem;
+    }
+
+    .dvd-image-legende strong {
+      display: block;
+      font-size: 0.98rem;
+      color: #ffffff;
+      margin-bottom: 0.3rem;
+    }
+
+    .dvd-image-legende span {
+      font-size: 0.88rem;
+      color: #d9c8c0;
+    }
+
+    /* Bilan simple et aéré */
+    .dvd-bilan-boite {
+      background-color: #381820;
+      border: 1px solid rgba(212, 163, 89, 0.25);
+      border-radius: 10px;
+      padding: 1.8rem 2rem;
+      font-size: 0.98rem;
+      color: #f0e6e0;
+      line-height: 1.7;
+    }
+
+    /* Pied de page harmonisé */
+    body.page-dvd .pied-de-page {
+      background-color: #210d12;
+      border-top: 1px solid rgba(212, 163, 89, 0.2);
+      margin-top: 2rem;
+    }
+
+    body.page-dvd .droits-auteur,
+    body.page-dvd .reseaux-sociaux a {
+      color: #dfd0c8;
+    }
+
+    body.page-dvd .reseaux-sociaux a:hover {
+      color: #d4a359;
+    }
+
+    @media (max-width: 768px) {
+      .dvd-hero {
+        padding-top: 150px;
+      }
+
+      .dvd-titre {
+        font-size: 2.1rem;
+      }
+    }
+  </style>
+</head>
+<body class="page-dvd">
+
+  <!-- EN-TÊTE -->
+  <header class="en-tete">
+    <div class="conteneur-en-tete">
+      <a href="index.html" class="logo">
+        <p class="texte">Z.IJ</p>
+        <span>Projet Académique • BTS SIO SLAM</span>
+      </a>
+
+      <ul class="navigation-ordinateur">
+        <li><a href="index.html#projets">&larr; Retour aux projets</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="veille.html">Veille</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- INTRODUCTION PLEINE LARGEUR -->
+  <section class="dvd-hero">
+    <div class="dvd-conteneur-large">
+      <span class="dvd-etiquette"><i class="fa-solid fa-film"></i> Projet de 1re année • BTS SIO SLAM</span>
+      <h1 class="dvd-titre">DVD Store — Site de vente de films</h1>
+      <p class="dvd-description-courte">
+        Un site web développé petit à petit durant ma première année de BTS SIO pour mettre en pratique chaque nouvelle notion vue en cours.
+      </p>
+
+      <div class="dvd-infos-ligne">
+        <div class="dvd-info-item">
+          <span>Date du projet</span>
+          <strong>Année scolaire 2025 – 2026</strong>
+        </div>
+        <div class="dvd-info-item">
+          <span>Durée</span>
+          <strong>Étalé sur la 1re année</strong>
+        </div>
+        <div class="dvd-info-item">
+          <span>Cadre</span>
+          <strong>Cours & TP de développement</strong>
+        </div>
+        <div class="dvd-info-item">
+          <span>Langages utilisés</span>
+          <strong>HTML, CSS, PHP, MySQL, JavaScript</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. CONTEXTE & ÉVOLUTION -->
+  <section class="dvd-section">
+    <div class="dvd-conteneur-large">
+      <h2 class="dvd-section-titre">
+        <i class="fa-solid fa-layer-group"></i> Comment le projet a évolué
+      </h2>
+      <p class="dvd-texte">
+        Ce projet n'a pas été fait d'un seul coup : nous l'avons construit au fur et à mesure de l'année. À chaque fois que nous apprenions une nouvelle notion en cours, nous l'ajoutions directement sur le site <strong>DVD Store</strong>.
+      </p>
+      <p class="dvd-texte">
+        Cela m'a permis de partir d'une simple page en HTML et CSS pour arriver à un vrai site dynamique relié à une base de données, avec création de compte, gestion de session et simulation de paiement.
+      </p>
+
+      <div class="dvd-grille-etapes">
+        <div class="dvd-etape">
+          <span class="dvd-etape-numero">Étape 1</span>
+          <h3>Pages en HTML & CSS</h3>
+          <p>Création de la structure du site, de l'affichage des films et du design sombre adapté à l'univers du cinéma.</p>
+        </div>
+        <div class="dvd-etape">
+          <span class="dvd-etape-numero">Étape 2</span>
+          <h3>Formulaires & Connexion</h3>
+          <p>Ajout des pages d'inscription et de connexion pour permettre aux visiteurs de se créer un compte.</p>
+        </div>
+        <div class="dvd-etape">
+          <span class="dvd-etape-numero">Étape 3</span>
+          <h3>Sessions & Base de données</h3>
+          <p>Utilisation des variables de session PHP et connexion à MySQL pour stocker les utilisateurs et les DVD.</p>
+        </div>
+        <div class="dvd-etape">
+          <span class="dvd-etape-numero">Étape 4</span>
+          <h3>Paiement et FPDF</h3>
+          <p>Mise en place d'un formulaire permettant de simuler un achat et de valider une commande sans réel paiement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. FONCTIONNALITÉS -->
+  <section class="dvd-section">
+    <div class="dvd-conteneur-large">
+      <h2 class="dvd-section-titre">
+        <i class="fa-solid fa-code"></i> Les fonctionnalités réalisées
+      </h2>
+
+      <div class="dvd-grille-fonctions">
+        <div class="dvd-fonction">
+          <h3>Catalogue de films</h3>
+          <p>Affichage des DVD disponibles avec leur titre, leur affiche, leur genre et leur prix directement depuis la base de données.</p>
+        </div>
+        <div class="dvd-fonction">
+          <h3>Inscription & Connexion</h3>
+          <p>Formulaire d'inscription et d'authentification avec maintien de la session utilisateur grâce aux variables de session PHP.</p>
+        </div>
+        <div class="dvd-fonction">
+          <h3>Ajout d'un DVD</h3>
+          <p>Formulaire permettant d'ajouter un nouveau film dans la base de données pour compléter le catalogue.</p>
+        </div>
+        <div class="dvd-fonction">
+          <h3>Simulation de paiement</h3>
+          <p>Vérification du formulaire de commande en JavaScript pour simuler un paiement en ligne et confirmer l'achat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. APERÇUS DU SITE -->
+  <section class="dvd-section">
+    <div class="dvd-conteneur-large">
+      <h2 class="dvd-section-titre">
+        <i class="fa-regular fa-images"></i> Aperçus du site
+      </h2>
+      <p class="dvd-texte">
+        Voici trois écrans qui montrent l'interface du catalogue, l'espace de connexion et l'ajout de DVD :
+      </p>
+
+      <div class="dvd-galerie">
+        <!-- Image 1 -->
+        <figure class="dvd-image-carte">
+          <img src="dvd store.png" alt="Catalogue DVD Store">
+          <figcaption class="dvd-image-legende">
+            <strong>1. Catalogue DVD Store</strong>
+            <span>Page principale présentant les films disponibles.</span>
+          </figcaption>
+        </figure>
+
+        <!-- Image 2 -->
+        <figure class="dvd-image-carte">
+          <img src="dvd-connexion.png" alt="Page de connexion DVD Store">
+          <figcaption class="dvd-image-legende">
+            <strong>2. Page de connexion</strong>
+            <span>Formulaire d'authentification et gestion des sessions.</span>
+          </figcaption>
+        </figure>
+
+        <!-- Image 3 -->
+        <figure class="dvd-image-carte">
+          <img src="dvd-ajout.png" alt="Ajout de DVD et paiement">
+          <figcaption class="dvd-image-legende">
+            <strong>3. Ajout de DVD / Paiement</strong>
+            <span>Insertion d'un nouveau film et simulation de commande.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CE QUE J'AI APPRIS -->
+  <section class="dvd-section">
+    <div class="dvd-conteneur-large">
+      <h2 class="dvd-section-titre">
+        <i class="fa-solid fa-check"></i> Ce que ce projet m'a apporté
+      </h2>
+      <div class="dvd-bilan-boite">
+        Ce projet m'a vraiment aidée à relier tout ce que j'ai appris en première année. J'ai compris comment faire communiquer le front-end (HTML, CSS, JavaScript) avec le back-end (PHP et base de données MySQL), et comment utiliser les sessions pour garder un utilisateur connecté d'une page à l'autre.
+      </div>
+    </div>
+  </section>
+
+  <!-- PIED DE PAGE -->
+  <footer class="pied-de-page">
+    <div class="conteneur-pied-de-page">
+      <p class="droits-auteur">&copy; 2026 Zainab Ijaz. Portfolio BTS SIO.</p>
+      <ul class="reseaux-sociaux">
+        <li><a href="index.html#contact" aria-label="Contact"><i class="fa-solid fa-envelope"></i></a></li>
+        <li><a href="https://github.com/ijazzainab76-lang" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
+</html>
